@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only in debug (test) builds: a helper screen that makes a sample video for testing Video to MP3. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".debug.MakeSampleVideoActivity"
+            android:exported="true" />
+        <!-- Shares the app's own test files to itself, to test converting many files at once. -->
+        <activity
+            android:name=".debug.ShareTestFilesActivity"
+            android:exported="true" />
+        <!-- A test page for the glass design system (blur, edge glow, fallbacks). -->
+        <activity
+            android:name=".debug.GlassDemoActivity"
+            android:exported="true" />
+    </application>
+</manifest>

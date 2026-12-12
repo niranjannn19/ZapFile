@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every word the user sees lives here, so the app can be translated in Phase 5. -->
+<resources>
+    <string name="app_name">ZapFile</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_all_tools">All Tools</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="back">Back</string>
+
+    <!-- Home -->
+    <string name="home_title">Convert anything</string>
+    <string name="home_popular">Popular</string>
+    <string name="home_categories">Categories</string>
+    <string name="home_recent">Recent</string>
+    <string name="recent_empty_title">No files yet</string>
+    <string name="recent_empty_message">Files you convert will show up here, ready to open or share.</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search, e.g. \"pdf to word\" or \"shrink photo\"</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_try">Try searching for</string>
+    <string name="search_clear_recent">Clear</string>
+    <string-array name="search_suggestions">
+        <item>pdf to word</item>
+        <item>heic</item>
+        <item>shrink photo</item>
+        <item>video to mp3</item>
+    </string-array>
+    <string name="search_no_results_title">Nothing found</string>
+    <string name="search_no_results_message">Try a file type like \"pdf\" or \"heic\", or an action like \"compress\".</string>
+
+    <!-- Categories -->
+    <string name="category_documents">Documents</string>
+    <string name="category_images">Images</string>
+    <string name="category_audio">Audio</string>
+    <string name="category_video">Video</string>
+    <string name="category_ebooks">Ebooks</string>
+    <string name="category_archives">Archives</string>
+    <string name="category_pdf_tools">PDF Tools</string>
+    <string name="category_3d_cad">3D/CAD</string>
+    <string name="category_data">Data</string>
+    <string name="category_more">More</string>
+    <string name="coming_soon">Coming soon</string>
+    <string name="coming_soon_message">Tools for this category arrive in a later update.</string>
+
+    <!-- One tool's screen -->
+    <string name="tool_works_with">Works with</string>
+    <string name="tool_creates">Creates</string>
+    <string name="tool_same_type">The same type as your file</string>
+    <string name="tool_quality">Quality</string>
+    <string name="fidelity_perfect">Nothing is lost</string>
+    <string name="fidelity_good">Looks the same</string>
+    <string name="fidelity_approximate">Layout may change</string>
+    <string name="fidelity_experimental">Experimental, may fail on some files</string>
+    <string name="tool_needs_newer_android">This tool needs a newer version of Android than this phone has.</string>
+    <string name="tool_coming_next_update">Coming in the next update. You can already see what this tool will do.</string>
+    <string name="tool_coming_short">Coming in the next update</string>
+
+    <!-- Picking files -->
+    <string name="choose_file">Choose a file</string>
+    <string name="choose_files">Choose files</string>
+    <string name="choose_other_file">Choose a different file</string>
+    <string name="add_more_files">Add more</string>
+    <string name="file_checking">Checking your file…</string>
+    <string name="file_unreadable">This file could not be opened. It may have been moved or deleted.</string>
+    <string name="file_unknown_type">We could not tell what kind of file this is, so this tool can\'t use it.</string>
+    <string name="file_wrong_type">This file is a %1$s, but \"%2$s\" works with %3$s.</string>
+    <string name="file_needs_newer_android">This phone\'s Android version can\'t open %1$s files. Android 9 or newer is needed.</string>
+    <string name="file_try_these">These tools can use it:</string>
+    <string name="file_no_tools">There is no tool for this kind of file yet.</string>
+    <string name="files_some_dont_fit">Some files don\'t fit this tool. Remove them to continue.</string>
+    <string name="file_doesnt_fit">Doesn\'t fit this tool</string>
+    <string name="merge_needs_two">Pick at least 2 PDF files to merge.</string>
+    <string name="file_order_hint">Pages follow this order. Use the arrows to change it.</string>
+    <string name="file_move_up">Move up</string>
+    <string name="file_move_down">Move down</string>
+    <string name="file_remove">Remove</string>
+    <string name="or_word">or</string>
+
+    <!-- The big button -->
+    <string name="action_convert">Convert</string>
+    <string name="action_compress">Compress</string>
+    <string name="action_resize">Resize</string>
+    <string name="action_merge">Merge</string>
+    <string name="action_rotate">Rotate</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_pack">Pack</string>
+    <string name="action_extract">Choose folder and extract</string>
+    <string name="tool_any_files">Any files</string>
+    <string name="tool_creates_folder">A folder with the files inside</string>
+    <string name="error_archive_unsafe">This archive looks unsafe: it tried to put files outside its folder or would unpack to far too much data. It was stopped and nothing was kept.</string>
+    <string name="result_extracted">Unpacked %1$d files into the folder \"%2$s\" in the place you chose.</string>
+    <string name="open_folder">Open folder</string>
+    <string name="option_video_size">Video size</string>
+    <string name="video_size_original">Same</string>
+    <string name="video_size_value">%1$dp</string>
+    <string name="option_video_quality">Quality</string>
+    <string name="video_quality_high">High</string>
+    <string name="video_quality_medium">Medium</string>
+    <string name="video_quality_low">Small</string>
+    <string name="video_compress_hint">720p looks good on phones and makes a much smaller file. A video is never made bigger than it already is.</string>
+
+    <!-- Options -->
+    <string name="options_title">Options</string>
+    <string name="option_quality">Quality: %1$d%%</string>
+    <string name="option_webp_mode">WebP type</string>
+    <string name="webp_lossy">Smaller (lossy)</string>
+    <string name="webp_lossless">Perfect (lossless)</string>
+    <string name="webp_lossless_hint">Lossless keeps every pixel exactly, but the file is bigger.</string>
+    <string name="option_rotate">Turn</string>
+    <string name="rotate_none">None</string>
+    <string name="rotate_90">90° right</string>
+    <string name="rotate_180">180°</string>
+    <string name="rotate_270">90° left</string>
+    <string name="option_flip">Mirror</string>
+    <string name="flip_horizontal">Left ↔ right</string>
+    <string name="flip_vertical">Top ↕ bottom</string>
+    <string name="option_quality_hint">Higher keeps more detail. Lower makes a smaller file.</string>
+    <string name="option_resize_by">Resize by</string>
+    <string name="option_longest_side">Longest side</string>
+    <string name="option_percent">Percent</string>
+    <string name="option_pixels">%1$d px</string>
+    <string name="option_percent_value">Size: %1$d%% of the original</string>
+    <string name="option_resize_hint">The picture keeps its shape.</string>
+    <string name="option_compression">How much to shrink</string>
+    <string name="level_light">Light</string>
+    <string name="level_medium">Medium</string>
+    <string name="level_strong">Strong</string>
+    <string name="level_strongest">Strongest</string>
+    <string name="image_compression_light">Almost no visible change.</string>
+    <string name="image_compression_medium">A good balance of size and quality.</string>
+    <string name="image_compression_strong">Smallest file. Fine details may look softer.</string>
+    <string name="pdf_compression_light">Shrinks big pictures a little. Text stays selectable.</string>
+    <string name="pdf_compression_medium">Shrinks pictures more. Text stays selectable.</string>
+    <string name="pdf_compression_pictures">Turns every page into a picture. Smallest file, but text can no longer be selected, copied or searched.</string>
+    <string name="option_page_size">Page size</string>
+    <string name="page_a4">A4</string>
+    <string name="page_fit">Fit to picture</string>
+    <string name="option_orientation">Orientation</string>
+    <string name="orientation_auto">Auto</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape</string>
+    <string name="option_margin">Margin</string>
+    <string name="margin_none">None</string>
+    <string name="margin_small">Small</string>
+    <string name="margin_large">Large</string>
+
+    <!-- Working and result -->
+    <string name="job_working">Working on it…</string>
+    <string name="job_percent">%1$d%%</string>
+    <string name="job_leave_hint">You can leave this screen. The work carries on, and the file will be in History.</string>
+    <string name="cancel">Cancel</string>
+    <string name="job_cancelled_title">Cancelled</string>
+    <string name="job_cancelled_message">Nothing was saved.</string>
+    <string name="job_failed_title">That didn\'t work</string>
+    <string name="job_gone">This job is no longer available. Look in History for the result.</string>
+    <string name="try_again">Try again</string>
+    <string name="result_done">Done!</string>
+    <string name="result_before">Before</string>
+    <string name="result_after">After</string>
+    <string name="result_smaller">%1$d%% smaller</string>
+    <string name="result_saved_downloads">Saved in Downloads › ZapFile</string>
+    <string name="result_saved_app">Saved inside the app. Tap \"Save as\" to keep a copy wherever you like.</string>
+    <string name="result_already_small">This file was already as small as it can get, so it was kept as it was.</string>
+    <string name="open">Open</string>
+    <string name="share">Share</string>
+    <string name="save_as">Save as</string>
+    <string name="convert_another">Convert another</string>
+    <string name="saved_copy">Copy saved</string>
+    <string name="save_failed">Could not save the copy.</string>
+    <string name="no_app_to_open">No app on this phone can open this file.</string>
+    <string name="file_gone">This file is no longer there. It may have been moved or deleted.</string>
+
+    <!-- What went wrong, in plain words -->
+    <string name="error_password">This PDF is protected with a password, so it can\'t be changed.</string>
+    <string name="error_unreadable">The file could not be read. It may be damaged, or in a form this app can\'t open.</string>
+    <string name="error_not_supported">This phone can\'t do this conversion.</string>
+    <string name="error_too_big">This file is too big for this phone to handle.</string>
+    <string name="error_no_space">Your phone is out of storage space. Free some space and try again.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="error_no_audio">This video has no sound, so there is nothing to turn into MP3.</string>
+    <string name="error_audio_not_supported">The sound in this video is in a format this phone can\'t play, so it can\'t be turned into MP3.</string>
+    <string name="error_scanned_pdf">This PDF looks like scanned pages: it holds pictures of text, not text itself, so there is no text to take out. For PDF to Word, choose \"Keep exact look\" to put the pages in as pictures.</string>
+    <string name="option_word_layout">Layout</string>
+    <string name="word_layout_editable">Editable text</string>
+    <string name="word_layout_exact">Keep exact look</string>
+    <string name="word_layout_editable_hint">Words, headings, lists and pictures you can edit. The layout may change.</string>
+    <string name="word_layout_exact_hint">Each page becomes one picture, so it looks exactly like the PDF, but the words can\'t be edited or searched.</string>
+    <string name="error_old_word">This is an old Word file (.doc). Only newer .docx files work for now. Open it in Word or Google Docs and save it as .docx first.</string>
+    <string name="file_old_word">This is an old Office file (.doc, .xls or .ppt from before 2007). Only the newer kinds (.docx, .xlsx, .pptx) work. Open it in Office or Google Docs, save it in the new format, then try again.</string>
+
+    <!-- MP3 -->
+    <string name="option_bitrate">MP3 quality</string>
+    <string name="option_kbps">%1$d kbps</string>
+    <string name="option_bitrate_hint">192 kbps sounds great for most music. 320 is the best quality but makes a bigger file; 128 is smallest.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel">Conversions</string>
+    <string name="notification_channel_description">Shows progress while files are being converted.</string>
+    <string name="notification_progress">Working… %1$d%%</string>
+    <string name="notification_done">Finished: %1$s</string>
+    <string name="notification_failed">Couldn\'t finish %1$s</string>
+
+    <!-- Shared from another app -->
+    <string name="open_with_title">What do you want to do?</string>
+    <string name="open_with_files">%1$d files</string>
+    <string name="open_with_many_hint">These tools can use all of these files together, or convert each one with the same settings.</string>
+    <string name="open_with_none_for_many">No tool can use these files together yet. Try sharing one file at a time.</string>
+
+    <!-- History -->
+    <string name="history_empty_title">No conversions yet</string>
+    <string name="history_empty_message">Everything you convert is listed here, so you can open or share it again.</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_clear_title">Clear History?</string>
+    <string name="history_clear_message">The list will be emptied. Your converted files stay where they are.</string>
+    <string name="history_failed">Failed</string>
+    <string name="history_more">More options</string>
+    <string name="history_remove">Remove from History</string>
+    <string name="history_line">%1$s · %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_system">Same as phone</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Wallpaper colours</string>
+    <string name="settings_dynamic_color_sub">Match the app\'s colours to your wallpaper</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_title">Your files stay on your phone</string>
+    <string name="settings_privacy_sub">No ads, no tracking, no account. Files are converted on this device.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+
+    <!-- Phase 3: PDF page tools, PDF to pictures and text, Enlarge Picture -->
+    <string name="action_save_pdf">Save new PDF</string>
+    <string name="action_enlarge">Enlarge</string>
+    <string name="action_choose_folder_save">Choose folder and save</string>
+    <string name="action_split">Split</string>
+    <string name="action_extract_pages">Extract pages</string>
+    <string name="action_delete_pages">Delete pages</string>
+    <string name="error_pages_invalid">Those pages don\'t fit this PDF, or no pages would be left. Check the page numbers and try again.</string>
+    <string name="error_upscale_too_big">This picture would be too big for your phone\'s memory once enlarged. Try a smaller \"Enlarge by\" choice, or shrink the picture first with Resize Image.</string>
+    <plurals name="pdf_page_count">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <plurals name="split_makes">
+        <item quantity="one">This makes %d PDF.</item>
+        <item quantity="other">This makes %d PDFs.</item>
+    </plurals>
+    <string name="option_split_how">Split</string>
+    <string name="split_each_page">Per page</string>
+    <string name="split_every_n">Every few</string>
+    <string name="split_ranges">By ranges</string>
+    <string name="split_every_value">Every %d pages</string>
+    <string name="pages_to_split">Parts, like 1-3, 4-6</string>
+    <string name="split_ranges_hint">Each part between commas becomes its own PDF. \"8-\" means page 8 to the end.</string>
+    <string name="pages_to_keep">Pages to keep</string>
+    <string name="pages_to_delete">Pages to delete</string>
+    <string name="pages_to_use">Pages</string>
+    <string name="pages_placeholder">1-3, 5, 8-10</string>
+    <string name="pages_field_hint">Write single pages and ranges with commas, like 1-3, 5, 8-10. \"last\" means the last page.</string>
+    <string name="option_rotate_pages">Turn pages</string>
+    <string name="page_turn_right">90° right</string>
+    <string name="page_turn_left">90° left</string>
+    <string name="page_turn_around">180°</string>
+    <string name="option_which_pages">Which pages</string>
+    <string name="pages_all">All pages</string>
+    <string name="pages_some">Only some</string>
+    <string name="option_bundle">Save the files</string>
+    <string name="bundle_zip">As one ZIP</string>
+    <string name="bundle_folder">In a folder</string>
+    <string name="bundle_zip_hint">One ZIP file in Downloads, easy to send.</string>
+    <string name="bundle_folder_hint">You choose a folder; a new folder with all the files is made inside it.</string>
+    <string name="organize_summary">New order ready: %1$d pages, %2$d removed, %3$d turned.</string>
+    <string name="organize_open">Arrange pages</string>
+    <string name="organize_cant_preview">This PDF\'s pages can\'t be shown here. It may be password-protected or damaged.</string>
+    <string name="organize_title">Arrange pages</string>
+    <string name="organize_selected">%d selected</string>
+    <string name="organize_reset">Start over</string>
+    <string name="organize_done">Done</string>
+    <string name="organize_instructions">Press and hold a page, then drag it to move it. Or tap pages to select them and use the buttons below to move, turn or remove them.</string>
+    <string name="organize_move_first">Move to the start</string>
+    <string name="organize_move_earlier">Move earlier</string>
+    <string name="organize_move_later">Move later</string>
+    <string name="organize_move_last">Move to the end</string>
+    <string name="organize_remove">Remove</string>
+    <plurals name="organize_remove_confirm">
+        <item quantity="one">Remove the selected page from the new PDF? Your original PDF is not changed.</item>
+        <item quantity="other">Remove %d selected pages from the new PDF? Your original PDF is not changed.</item>
+    </plurals>
+    <string name="organize_page_description">Position %1$d, original page %2$d</string>
+    <string name="organize_page_was">%1$d (was %2$d)</string>
+    <string name="option_picture_sharpness">Picture sharpness</string>
+    <string name="dpi_screen">Screen</string>
+    <string name="dpi_good">Good</string>
+    <string name="dpi_print">Print</string>
+    <string name="dpi_hint">%d dots per inch. Sharper pictures are bigger files.</string>
+    <string name="option_enlarge_by">Enlarge by</string>
+    <string name="enlarge_factor">%d×</string>
+    <string name="enlarge_result_size">%1$d × %2$d becomes %3$d × %4$d pixels.</string>
+    <string name="option_enlarge_method">Method</string>
+    <string name="enlarge_lanczos">Crisper</string>
+    <string name="enlarge_bicubic">Smoother</string>
+    <string name="error_old_office">This is an old Office file (.xls or .ppt from before 2007). Open it in Excel, PowerPoint or Google Sheets/Slides, save it as .xlsx or .pptx, then try again.</string>
+    <string name="error_drm">This eBook is copy-protected (DRM), so it can\'t be opened. Only eBooks without copy protection can be converted.</string>
+    <string name="option_table_layout">Table on the page</string>
+    <string name="table_fit_width">Fit to width</string>
+    <string name="table_fit_width_hint">All columns fit across the page; the page turns sideways and the letters get smaller when the table is wide.</string>
+    <string name="table_split_hint">Letters stay a normal size; columns that don\'t fit go onto extra pages.</string>
+    <string name="option_sheet">Sheet</string>
+    <string name="sheet_hint">A CSV file holds one sheet. Pick the one you want.</string>
+    <string name="option_text_size">Letter size</string>
+    <string name="text_size_value">%d pt</string>
+    <string name="option_svg_width">Picture width</string>
+    <string name="svg_width_hint">SVG drawings stay sharp at any size; the height follows the drawing\'s shape.</string>
+    <string name="excel_one_sheet">All pages on one sheet</string>
+    <string name="excel_one_sheet_hint">Off: one Excel sheet for each PDF page.</string>
+    <string name="gif_part">From %1$s s to %2$s s (%3$s s)</string>
+    <string name="gif_part_hint">Drag the two handles to choose the part of the video. At most 30 seconds.</string>
+    <string name="gif_length">Length</string>
+    <string name="gif_seconds">%d s</string>
+    <string name="gif_fps">Smoothness</string>
+    <string name="gif_fps_value">%d frames/s</string>
+    <string name="gif_width">Width</string>
+    <string name="gif_loop">Play again and again (loop)</string>
+    <string name="gif_dither">Smooth colours (dithering)</string>
+    <string name="gif_dither_hint">Mixes dots of nearby colours, so skies and faces look less blocky. Makes the file a bit bigger.</string>
+    <string name="gif_size_estimate">Can be up to about %s for busy video; simple scenes are much smaller. Shorter, narrower or less smooth GIFs are lighter.</string>
+    <string name="batch_hint">Each of the %d files is converted on its own, with the same settings. If one fails, the others carry on.</string>
+    <string name="batch_too_many">That is more than %d files. Please remove some and convert them in a second go.</string>
+    <string name="batch_working">File %1$d of %2$d</string>
+    <string name="batch_skip">Skip this file</string>
+    <string name="batch_cancel_all">Cancel all</string>
+    <string name="batch_result_title">%1$d of %2$d done</string>
+    <string name="batch_failed_files">Some files could not be converted. Tap one to see why.</string>
+    <string name="batch_skipped">Skipped</string>
+    <string name="batch_save_all">Save all</string>
+    <string name="batch_share_all">Share all</string>
+    <string name="batch_save_zip">ZIP</string>
+    <string name="batch_saved_all">Saved %d files in the folder you chose.</string>
+    <string name="batch_saved_zip">Saved the ZIP.</string>
+    <string name="batch_files_in_downloads">All finished files are also in Downloads › ZapFile.</string>
+    <string name="history_batch_expand">Show the files</string>
+    <plurals name="notification_batch_done">
+        <item quantity="one">%1$d of %2$d file done</item>
+        <item quantity="other">%1$d of %2$d files done</item>
+    </plurals>
+    <plurals name="history_batch_files">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="history_batch_done">
+        <item quantity="one">%1$d of %2$d done</item>
+        <item quantity="other">%1$d of %2$d done</item>
+    </plurals>
+    <string name="home_favourites">Favourites</string>
+    <string name="favourite_add">Add to favourites</string>
+    <string name="favourite_remove">Remove from favourites</string>
+    <string name="settings_reduce_effects">Reduce transparency and motion</string>
+    <string name="settings_reduce_effects_sub">Solid panels and calmer animations. Easier to read and saves a little battery.</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_about_text">Version %1$s\nFree, no ads, no tracking. Works offline.</string>
+    <string name="settings_licenses">Open source licences</string>
+    <string name="settings_licenses_sub">The free parts this app is built with, including the AI model</string>
+    <string name="option_enlarge_mode">How</string>
+    <string name="enlarge_ai">AI (sharper)</string>
+    <string name="enlarge_fast">Fast</string>
+    <string name="enlarge_ai_hint">The AI adds believable detail, all on your phone. It can invent small details and may smooth some textures; faces and text may look slightly different.</string>
+    <string name="enlarge_fast_hint">Makes the picture bigger and a little crisper in a few seconds, without adding new detail.</string>
+    <string name="enlarge_ai_time_seconds">AI takes about %d seconds for this picture.</string>
+    <plurals name="enlarge_ai_time_minutes">
+        <item quantity="one">AI takes about %d minute for this picture. Fast takes a few seconds.</item>
+        <item quantity="other">AI takes about %d minutes for this picture. Fast takes a few seconds.</item>
+    </plurals>
+    <string name="error_ai_not_available">AI Enlarge can\'t run on this phone. Choose \"Fast\" instead.</string>
+    <string name="enlarge_limited">This picture can be enlarged up to %d× on your phone. Bigger choices are switched off.</string>
+    <string name="enlarge_method_hint">Crisper uses Lanczos, Smoother uses bicubic.</string>
+    <string name="enlarge_sharpen">Gentle sharpening</string>
+    <string name="enlarge_sharpen_hint">Makes edges look a little clearer.</string>    <!-- Text that comes from the converter core: formats, tools, notes, page problems. Made by core_text.py. -->
+    <string name="format_pdf">PDF document</string>
+    <string name="format_docx">Word document</string>
+    <string name="format_txt">Text file</string>
+    <string name="format_txt_label">Text</string>
+    <string name="format_html">Web page (HTML)</string>
+    <string name="format_html_label">Web page</string>
+    <string name="format_pptx">PowerPoint slides</string>
+    <string name="format_xlsx">Excel spreadsheet</string>
+    <string name="format_csv">CSV table</string>
+    <string name="format_epub">EPUB eBook</string>
+    <string name="format_jpg">JPG photo</string>
+    <string name="format_png">PNG image</string>
+    <string name="format_heic">iPhone photo</string>
+    <string name="format_webp">WebP image</string>
+    <string name="format_bmp">BMP bitmap image</string>
+    <string name="format_gif">GIF image</string>
+    <string name="format_svg">SVG vector image</string>
+    <string name="format_avif">AVIF image</string>
+    <string name="format_mp3">MP3 audio</string>
+    <string name="format_m4a">M4A audio</string>
+    <string name="format_wav">WAV audio</string>
+    <string name="format_flac">FLAC lossless audio</string>
+    <string name="format_ogg">OGG Vorbis audio</string>
+    <string name="format_opus">Opus audio</string>
+    <string name="format_amr">AMR voice recording</string>
+    <string name="format_aac">AAC audio</string>
+    <string name="format_mp4">MP4 video</string>
+    <string name="format_mov">QuickTime video</string>
+    <string name="format_mkv">MKV video</string>
+    <string name="format_webm">WebM video</string>
+    <string name="format_three_gp">3GP video</string>
+    <string name="format_avi">AVI video</string>
+    <string name="format_zip">ZIP archive</string>
+    <string name="format_seven_z">7-Zip archive</string>
+    <string name="format_tar">TAR archive</string>
+    <string name="format_tar_gz">TAR.GZ archive</string>
+    <string name="format_gz">GZip compressed file</string>
+    <string name="family_document">Document</string>
+    <string name="family_image">Image</string>
+    <string name="family_audio">Audio</string>
+    <string name="family_video">Video</string>
+    <string name="family_archive">Archive</string>
+    <string name="family_spreadsheet">Spreadsheet</string>
+    <string name="family_ebook">eBook</string>
+    <string name="note_gif_first_frame">Only the first picture of an animated GIF is kept.</string>
+    <string name="note_jpg_no_transparency">JPG has no transparency. See-through areas become white.</string>
+    <string name="note_bmp_big">BMP files are much bigger than other picture formats.</string>
+    <string name="note_svg_jpg_white">JPG has no transparency, so the background becomes white.</string>
+    <string name="note_svg_effects">Most drawings look right; very unusual SVG effects (filters, animation, outside fonts) may be left out.</string>
+    <string name="note_upscale">\"AI\" adds believable detail on your phone, but it can invent small details and may smooth textures; faces and text may look slightly different. \"Fast\" only makes the picture bigger and a little crisper. Very large results are limited so your phone doesn\'t run out of memory.</string>
+    <string name="note_pdf_to_images">Each page becomes one picture, so the words in it can\'t be selected or edited. A PDF with several pages gives several pictures, in a ZIP or a folder you choose.</string>
+    <string name="note_pdf_to_docx">\"Editable text\" keeps the words, headings, lists and pictures so you can edit them; tables, columns and the exact layout are not kept. \"Keep exact look\" makes each page a picture: it looks the same, but the words can\'t be edited.</string>
+    <string name="note_pdf_to_txt">Only the words are kept, as plain text: no pictures, fonts or layout. Scanned PDFs have no words inside, so they give no text.</string>
+    <string name="note_txt_to_pdf">Plain text only: the words are kept with their lines and paragraphs; there is no bold or colour in a text file.</string>
+    <string name="note_html_to_pdf">The page is drawn on your phone with internet switched off, so pictures and styles stored online are left out. Pages that need JavaScript may look empty or different.</string>
+    <string name="note_pptx_to_pdf">Simple slides look fine: text, pictures, shapes and background colours. Themes, charts, SmartArt, animations and special fonts won\'t be exact.</string>
+    <string name="note_epub_to_pdf">Chapters, pictures and simple styles are kept, on A4 pages. Fancy layouts and special fonts may look different. Books with DRM copy protection can\'t be opened.</string>
+    <string name="note_docx_to_pdf">Simple documents convert well: text, headings, lists, simple tables and pictures. Complex layouts, columns, special fonts, text boxes and charts may look different.</string>
+    <string name="note_wav_large">WAV files are very large: about 10 MB for every minute of sound.</string>
+    <string name="note_subtitles_dropped">Subtitles and extra sound tracks are not kept.</string>
+    <string name="note_avi_old">Some older AVI videos use formats this phone can\'t play. Subtitles are not kept.</string>
+    <string name="note_compress_video">Smaller videos lose some sharpness. Choose a higher quality to keep more detail.</string>
+    <string name="note_archive_password">Password-protected archives and RAR files can\'t be opened yet.</string>
+    <string name="note_xlsx_to_csv">CSV holds one sheet of plain values: formatting, formulas (their results are kept), charts and pictures are not kept.</string>
+    <string name="note_xlsx_to_pdf">The values are printed as a clean table. Colours, merged cells, charts and pictures are not kept.</string>
+    <string name="note_pdf_to_xlsx">Works for simple tables: words are put into rows and columns by where they sit on the page. Complicated tables may need tidying, and scanned PDFs have no text to take out.</string>
+    <string name="note_video_to_gif">GIFs have no sound and at most 256 colours, and they get big quickly: keep them short and small.</string>
+    <string name="note_gif_to_mp4">The animation keeps its timing; MP4 files are usually much smaller than GIFs. See-through parts become white.</string>
+    <string name="op_compress_image">Compress Image</string>
+    <string name="op_compress_image_sub">Shrink photos, keep them sharp</string>
+    <string name="op_resize_image">Resize Image</string>
+    <string name="op_resize_image_sub">Change size in pixels or percent</string>
+    <string name="op_rotate_image">Rotate or Flip Image</string>
+    <string name="op_rotate_image_sub">Turn a picture or mirror it</string>
+    <string name="op_upscale_image">Enlarge Picture</string>
+    <string name="op_upscale_image_sub">Make a picture 2, 3 or 4 times bigger</string>
+    <string name="op_compress_pdf">Compress PDF</string>
+    <string name="op_compress_pdf_sub">Make a PDF smaller to send</string>
+    <string name="op_merge_pdf">Merge PDF</string>
+    <string name="op_merge_pdf_sub">Join several PDFs into one</string>
+    <string name="op_split_pdf">Split PDF</string>
+    <string name="op_split_pdf_sub">Cut a PDF into several smaller PDFs</string>
+    <string name="op_extract_pages">Extract Pages</string>
+    <string name="op_extract_pages_sub">Keep only the pages you choose</string>
+    <string name="op_delete_pages">Delete Pages</string>
+    <string name="op_delete_pages_sub">Remove pages you don\'t need</string>
+    <string name="op_rotate_pages">Rotate PDF Pages</string>
+    <string name="op_rotate_pages_sub">Turn all pages or just some</string>
+    <string name="op_organize_pages">Organize Pages</string>
+    <string name="op_organize_pages_sub">Move, turn or remove pages, with previews</string>
+    <string name="op_compress_video">Compress Video</string>
+    <string name="op_compress_video_sub">Make a video smaller to send</string>
+    <string name="op_mute_video">Mute Video</string>
+    <string name="op_mute_video_sub">Remove the sound from a video</string>
+    <string name="op_create_zip">Create ZIP</string>
+    <string name="op_create_zip_sub">Pack files into one .zip</string>
+    <string name="op_create_tar_gz">Create TAR.GZ</string>
+    <string name="op_create_tar_gz_sub">Pack files into one .tar.gz</string>
+    <string name="op_create_tar">Create TAR</string>
+    <string name="op_create_tar_sub">Pack files into one .tar (not squeezed)</string>
+    <string name="op_extract_archive">Extract Archive</string>
+    <string name="op_extract_archive_sub">Unpack ZIP, 7Z, TAR or GZ into a folder</string>
+    <string name="tool_from_to">%1$s to %2$s</string>
+    <string name="list_separator">, </string>
+    <string name="problem_type_pages">Type the pages you want, like 1-3, 5</string>
+    <string name="problem_pages_start_at_one">Pages start at 1</string>
+    <string name="problem_low_to_high">Write ranges from low to high, like %1$d-%2$d</string>
+    <string name="problem_not_a_number">\"%1$s\" isn\'t a page number. Use numbers like 1-3, 5</string>
+    <string name="problem_delete_every_page">You can\'t delete every page: a PDF needs at least one page.</string>
+    <string name="problem_one_page_split">This PDF has only one page, so there is nothing to split.</string>
+    <string name="problem_arrange_first">Tap \"Arrange pages\" to move, turn or remove pages first.</string>
+    <string name="problem_picture_too_large">This picture is already very large (%1$d × %2$d). Enlarging it would need more memory than a phone can safely use.</string>
+    <string name="problem_factor_too_large">%1$d× would be too large for your phone\'s memory. Choose %2$d× or less.</string>
+    <plurals name="problem_page_missing">
+        <item quantity="one">Page %1$d doesn\'t exist: this PDF has %2$d page</item>
+        <item quantity="other">Page %1$d doesn\'t exist: this PDF has %2$d pages</item>
+    </plurals>
+</resources>

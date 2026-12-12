@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Folders whose files may be handed to other apps (to open or share a result). -->
+<paths>
+    <!-- Results on Android 8 and 9 are kept in the app's own Download folder. -->
+    <external-files-path name="results" path="Download/" />
+</paths>
