@@ -2,7 +2,7 @@
 
 A free, ad-free, private file converter for Android. Kotlin + Jetpack Compose + Material 3.
 
-## Run it (Android Studio)
+## Run it 
 
 1. **File → Open…**, pick this `ZapFile` folder, click **Open**. Choose **Trust Project** if asked.
 2. Wait for the progress bar at the bottom ("Gradle sync") to finish. The first time takes a few minutes because it downloads libraries.
